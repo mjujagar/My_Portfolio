@@ -1,192 +1,297 @@
-Manoj Mahantesh Jujagar — Data & BI Analyst Portfolio
+# 👋 Manoj Mahantesh Jujagar — Data & BI Analyst Portfolio
 
-This repository contains my professional portfolio as a Data & BI Analyst, showcasing my experience, technical capabilities, business impact, analytics projects, certifications and education.
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-View%20Website-0C63CE?style=for-the-badge&logo=githubpages&logoColor=white)](https://mjujagar.github.io/My_Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mj3507/)
+[![GitHub](https://img.shields.io/badge/GitHub-View%20Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mjujagar?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mjujagar@gmail.com)
 
-The portfolio is designed to give recruiters, hiring managers and data professionals a clear view of how I use Power BI, SQL, Salesforce CRM, Power Query, Advanced Excel and reporting automation to transform complex datasets into decision-ready insights.
+---
 
-Live Portfolio
+## 📌 About This Portfolio
 
-View the portfolio:
-https://mjujagar.github.io/My_Portfolio/
+This repository contains my professional portfolio as a **Data & BI Analyst**, showcasing my experience, technical capabilities, business impact, analytics projects, certifications and education.
 
-About This Portfolio
+The portfolio is designed to give recruiters, hiring managers and data professionals a clear view of how I use **Power BI, SQL, Salesforce CRM, Power Query, Advanced Excel and reporting automation** to transform complex datasets into **decision-ready insights**.
 
-This portfolio highlights more than three years of experience across insurance, B2B software, EdTech and BFSI, with a focus on business intelligence, reporting automation, data modelling, data quality and stakeholder decision support.
+---
 
-It demonstrates how I combine technical analytics skills with commercial understanding to deliver measurable outcomes, including:
+## 🎯 Professional Focus
 
-45% faster reporting cycles
-25% fewer reporting errors
-35% reduction in manual workload
-20% improvement in stakeholder satisfaction
-£500K+ in strategic decisions supported
-99.5% reconciliation accuracy
-Portfolio Sections
-Home
+I have **3+ years of experience** across:
 
-The opening section provides a concise introduction to my profile as a Data & BI Analyst, along with my main areas of expertise:
+- ✅ Insurance
+- ✅ B2B Software
+- ✅ EdTech
+- ✅ BFSI
 
-Power BI
-SQL
-Reporting Automation
-Data Modelling
-Business Intelligence
-Decision Support
+My work focuses on:
 
-It also includes direct links to my CV, LinkedIn, GitHub and AI-built portfolio.
+- 📊 Business Intelligence and Dashboard Development
+- 🧩 Data Modelling and Star Schema Design
+- ⚙️ Reporting Automation
+- 🧹 Data Quality and Reconciliation
+- 📈 KPI and Performance Reporting
+- 🤝 Stakeholder Decision Support
 
-About Me
+---
 
-This section provides an overview of my professional background, industries, education and the value I can bring to an organisation.
+## 📈 Business Impact
+
+| Achievement | Outcome |
+|---|---:|
+| Faster reporting cycles | **45% improvement** |
+| Reporting errors | **25% reduction** |
+| Manual workload | **35% reduction** |
+| Stakeholder satisfaction | **20% improvement** |
+| Strategic decisions supported | **£500K+** |
+| Reconciliation accuracy | **99.5%** |
+
+---
+
+## 🧭 Portfolio Sections
+
+### 🏠 Home
+
+The opening section provides a concise introduction to my profile as a **Data & BI Analyst** and highlights my core areas of expertise:
+
+- Power BI
+- SQL
+- Reporting Automation
+- Data Modelling
+- Business Intelligence
+- Decision Support
+
+It also includes direct links to my:
+
+- CV
+- LinkedIn
+- GitHub
+- AI Portfolio
+- Email
+
+---
+
+### 👤 About Me
+
+This section explains my professional background, education, industry experience and the value I can bring to an organisation.
 
 It highlights my ability to:
 
-Build scalable dashboards and reporting solutions
-Automate recurring reporting processes
-Improve data quality and reporting accuracy
-Translate stakeholder requirements into clear KPIs
-Turn complex datasets into actionable business insights
-Professional Experience
+- ✅ Build scalable dashboards and reporting solutions
+- ✅ Automate recurring reporting processes
+- ✅ Improve data accuracy and reporting reliability
+- ✅ Translate stakeholder requirements into clear KPIs
+- ✅ Turn complex datasets into actionable business insights
+
+---
+
+### 💼 Professional Experience
 
 The experience section covers my work across the UK and India, including roles with:
 
-Liverpool Victoria (LV=)
-Join Momentum
-My Consult UK
-Tata Consultancy Services supporting Barclays Bank
+- **Liverpool Victoria (LV=)**
+- **Join Momentum**
+- **My Consult UK**
+- **Tata Consultancy Services — Barclays Bank**
 
 Each role includes measurable achievements, business outcomes and the tools used to deliver them.
 
-Skills & Expertise
+---
 
-This section is organised into three areas:
+### 🛠️ Skills & Expertise
 
-Technical Tools
+#### Technical Tools
 
-Power BI, SQL, Salesforce CRM, Advanced Excel, Power Query, DAX, Looker Studio, Python, SAP, JIRA, Git, Confluence and Generative AI tools.
+- Power BI
+- SQL
+- Salesforce CRM
+- Advanced Excel
+- Power Query
+- DAX
+- Looker Studio
+- Python
+- SAP
+- JIRA
+- Git
+- Confluence
+- Emergent AI
+- Generative AI
+- OpenAI
+- Anthropic
 
-Core Competencies
+#### Core Competencies
 
-Business intelligence, financial reporting, data modelling, star-schema design, KPI reporting, reporting automation, CRM analytics, ETL, data quality and reconciliation.
+- Business Intelligence
+- Financial Reporting
+- Data Modelling
+- Star Schema Design
+- KPI Reporting
+- Reporting Automation
+- CRM Analytics
+- ETL
+- Data Quality
+- Reconciliation
+- Dashboard Storytelling
 
-Professional Skills
+#### Professional Skills
 
-Stakeholder management, requirements gathering, cross-functional collaboration, data storytelling, problem-solving, process improvement and decision support.
+- Stakeholder Management
+- Requirements Gathering
+- Cross-functional Collaboration
+- Data Storytelling
+- Problem-solving
+- Process Improvement
+- Commercial Awareness
+- Decision Support
 
-Featured Projects
+---
 
-The portfolio currently includes two practical data projects.
+## 🚀 Featured Projects
 
-Medi Assist Insurance Claims Dashboard
+### 1. Power BI — Medi Assist Insurance Claims Dashboard
 
 An end-to-end Power BI solution built using a real health-insurance claims dataset.
 
-The project demonstrates:
+#### Key areas covered
 
-Data cleaning and transformation
-Star-schema modelling
-DAX measure development
-Insurance claims analysis
-Hospital and city-level performance analysis
-Loss-ratio and claim-spend reporting
-World Life Expectancy Analysis
+- Claims volume analysis
+- Hospital and city-level patterns
+- Loss ratio analysis
+- Claim leakage identification
+- Cashless vs reimbursement behaviour
+- DAX measures
+- Star schema modelling
+- Power Query transformations
 
-An exploratory data analysis project completed using MySQL.
+🔗 **Project Repository:**  
+[View on GitHub](https://github.com/mjujagar/Power-BI--Medi-Assist-Insurance_Claims_Dashboard)
 
-The project examines relationships between life expectancy and factors such as:
+---
 
-GDP
-Adult mortality
-Infant mortality
-Immunisation
-Schooling
-Development status
-Public-health indicators
+### 2. World Life Expectancy Analysis
 
-Each project includes a direct link to its GitHub repository.
+An exploratory data analysis project completed using **MySQL**.
 
-Certifications
+#### Key areas covered
 
-The certifications section includes completed credentials from:
+- GDP and development status
+- Adult and infant mortality
+- Immunisation
+- Schooling
+- Public-health indicators
+- Data validation
+- Aggregation
+- Segmentation
+- Trend analysis
+- Window functions
 
-McKinsey & Company
-BCG
-Accenture
-Maven Analytics
-JPMorgan Chase & Co.
-DeepLearning.AI
+🔗 **Project Repository:**  
+[View on GitHub](https://github.com/mjujagar/Exploratory-Data-Analysis---World-Life-Expectancy/tree/main)
 
-It also shows certifications currently in progress:
+---
 
-Microsoft Power BI Data Analyst — PL-300
-Salesforce Data 360 Cloud
-Education
+## 🎓 Education
 
-The education section highlights:
+### MSc Business Analytics  
+**University of Exeter Business School, UK**  
+**Grade:** Merit
 
-MSc Business Analytics from the University of Exeter Business School
-BTech Mechanical Engineering from DBATU
+Relevant modules include:
 
-Relevant analytics, database, statistics, visualisation, operations and engineering modules are also included.
+- Programming for Business Analytics
+- Database Management Technologies
+- Statistics & Probability
+- Data Visualization and Design Intelligence
+- Operations Analytics
 
-Contact
+### BTech Mechanical Engineering  
+**DBATU, Solapur, India**
 
-The contact section provides clickable links for:
+Relevant modules include:
 
-Email
-Phone
-LinkedIn
-GitHub
-AI Portfolio
-Downloadable CV
+- Fluid Mechanics
+- Manufacturing Processes
+- Mechatronics and Design
+- Statistics & Probability
+- Operations Research
+- Data Analysis & Interpretation
+- Environmental Studies
 
-I am currently based in Pune, Maharashtra, and open to suitable opportunities in India and the UK, including relocation.
+---
 
-Purpose of This Portfolio
+## 🏅 Certifications
 
-This portfolio was created to provide more than a traditional CV.
+### Completed
+
+- ✅ McKinsey Forward Program
+- ✅ Introduction to Strategy Consulting Job Simulation — BCG
+- ✅ Data Analytics and Visualization Job Simulation — Accenture
+- ✅ Toy Story KPI Dashboard Report — Maven Analytics
+- ✅ Advanced Excel Skills — JPMorgan Chase & Co.
+- ✅ GenAI for Software Development — DeepLearning.AI
+
+### In Progress
+
+- ⏳ Microsoft Power BI Data Analyst — PL-300
+- ⏳ Salesforce Data 360 Cloud
+
+---
+
+## 💡 Why Explore This Portfolio?
+
+This portfolio provides more than a traditional CV.
 
 It gives a practical view of:
 
-The business problems I have worked on
-The tools I use
-The measurable impact I have delivered
-The way I structure data and reporting solutions
-My ability to communicate insights clearly
-My commitment to continuous learning
+- ✅ The business problems I have worked on
+- ✅ The tools and technologies I use
+- ✅ The measurable impact I have delivered
+- ✅ My approach to data modelling and reporting
+- ✅ My ability to communicate insights clearly
+- ✅ My commitment to continuous learning
 
-It is intended for recruiters, hiring managers, analysts and business leaders looking for a candidate who can connect data, reporting and decision-making.
+It is designed for recruiters, hiring managers, analysts and business leaders looking for someone who can connect **data, reporting and decision-making**.
 
-Why Explore This Portfolio
+---
 
-This portfolio provides evidence of both technical capability and commercial impact.
+## 💻 Technical Structure
 
-Visitors can review:
+This portfolio is built using:
 
-Real project repositories
-Power BI and SQL work
-Business-focused analytics outcomes
-Professional experience across multiple industries
-Certifications and continuous-learning activity
-My latest downloadable CV
-Technical Structure
+- HTML
+- CSS
+- JavaScript
+- GitHub Pages
 
-This website is built as a lightweight static portfolio using:
+The website is:
 
-HTML
-CSS
-JavaScript
-GitHub Pages
+- ✅ Fully static
+- ✅ Mobile responsive
+- ✅ Fast loading
+- ✅ Free to host
+- ✅ Available without a sleeping server
+- ✅ Easy to update and maintain
 
-The site does not require a backend server, database or paid hosting plan.
+---
 
-Contact
+## 📬 Contact
 
-Manoj Mahantesh Jujagar
-Data & BI Analyst
-Pune, Maharashtra, India
-Open to Relocate
+**Manoj Mahantesh Jujagar**  
+**Data & BI Analyst**
 
-Email: mjujagar@gmail.com
-LinkedIn: https://www.linkedin.com/in/mj3507/
-GitHub: https://github.com/mjujagar?tab=repositories
+📍 Pune, Maharashtra, India  
+🌍 Open to Relocate  
+🇮🇳 Open to opportunities in India  
+🇬🇧 Open to opportunities in the UK  
+
+📧 **Email:** [mjujagar@gmail.com](mailto:mjujagar@gmail.com)  
+💼 **LinkedIn:** [linkedin.com/in/mj3507](https://www.linkedin.com/in/mj3507/)  
+💻 **GitHub:** [github.com/mjujagar](https://github.com/mjujagar?tab=repositories)  
+🌐 **Live Portfolio:** [mjujagar.github.io/My_Portfolio](https://mjujagar.github.io/My_Portfolio/)
+
+---
+
+<p align="center">
+  <strong>Turning complex data into clear, decision-ready business insights.</strong>
+</p>
+
