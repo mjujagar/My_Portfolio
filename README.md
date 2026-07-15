@@ -1,4 +1,4 @@
-# 👋 Manoj Mahantesh Jujagar — Data & BI Analyst Portfolio
+# 👋 Manoj Mahantesh Jujagar - Data & BI Analyst Portfolio
 
 [![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-View%20Website-0C63CE?style=for-the-badge&logo=githubpages&logoColor=white)](https://mjujagar.github.io/My_Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mj3507/)
