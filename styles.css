@@ -374,7 +374,11 @@ nav{
 }
 .contact>div>p{color:#bfe1ff}
 .contact span{color:#dceeff}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:11px;
+}
 .contact-grid a{
   background:#ffffff16;
   border:1px solid #ffffff31;
@@ -386,18 +390,31 @@ nav{
   align-items:center;
   transition:.25s;
 }
-.contact-grid a:hover{background:#fff;color:var(--blue-dark);transform:translateY(-3px)}
+.contact-grid a:hover{
+  background:#fff;
+  color:var(--blue-dark);
+  transform:translateY(-3px);
+}
 .contact-grid a:hover span{color:inherit}
-.contact-grid small{display:block}
-.contact-icon{
-  width:34px;
-  height:34px;
+.contact-grid .icon{
+  width:26px;
+  height:26px;
   display:grid;
   place-items:center;
-  border-radius:10px;
-  background:#ffffff1a;
+  font-size:14px;
   font-weight:800;
 }
+.contact-grid .icon svg{
+  width:18px;
+  height:18px;
+  fill:currentColor;
+}
+.contact-grid small{
+  grid-column:2;
+  display:block;
+  font-size:9px;
+}
+.contact-grid b{line-height:1.1}
 
 footer{background:#061f3e;color:#cfe3f8;padding:22px 0}
 footer .container{display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:11px}
