@@ -3,7 +3,7 @@
 
 /* RavenStack featured project */
 .ravenstack-dashboard{
-  background:url('assets/ravenstack-saas-dashboard.png') center/cover no-repeat;
+  background:url('assets/01_home_page.jpeg') center/cover no-repeat;
 }
 .projects .project-featured{
   grid-column:1 / -1;
